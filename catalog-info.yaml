@@ -1,0 +1,9 @@
+apiVersion: usebruno.com/v1alpha1
+kind: Bruno
+metadata:
+  name: bruno-genui-collection
+  title: bruno-genui-collection
+spec:
+  type: collection
+  url: https://github.com/vasharma05/test-collection/tree/main/collection
+  owner: group:default/guests
